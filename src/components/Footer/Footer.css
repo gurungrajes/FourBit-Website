@@ -1,0 +1,106 @@
+.footer-section {
+    background: #111;
+    color: #fff;
+    padding: 60px 10%;
+    background-color:  var(--footer-bg);
+        background-color: var(--footer-card-bg);
+    color: var(--footer-text);
+
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+
+
+.footer-img{
+    width: 100px;
+    height: 100px;
+
+}
+}
+
+.footer-describe {
+    max-width: 250px;
+}
+
+
+.footer-describe p {
+    
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+        color: var(--footer-link);
+
+}
+
+.footer-describe .copyright {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+        color: var(--footer-copyright);
+
+}
+
+.footer-company,
+.footer-resources {
+    min-width: 150px;
+}
+
+.footer-company h3,
+.footer-resources h3,
+.footer-contact h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #fff;
+        color: var(--footer-text);
+
+}
+
+.footer-company ul,
+.footer-resources ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-company li,
+.footer-resources li {
+    list-style: none;
+    margin: 6px 0;
+    font-size: 14px;
+    color: var(--footer-link);
+
+    transition: color 0.3s;
+}
+
+.footer-company li:hover,
+.footer-resources li:hover {
+        color: var(--footer-link-hover);
+
+}
+
+
+.footer-contact {
+    font-size: 14px;
+        color: var(--footer-contact);
+
+}
+
+.footer-contact p {
+    margin: 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.footer-contact svg {
+    font-size: 16px;
+  color: #fff;
+}
